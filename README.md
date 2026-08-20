@@ -2,10 +2,10 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxiggy.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/swiggy-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/swiggy-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/swiggy-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/swiggy-clone/#features)
 
-**MXIggy** is a production-ready, white-label Swiggy clone: a complete food-delivery platform with customer, restaurant, and delivery-partner apps — delivered with **100% source code ownership** in **6 working days**.
+**mxiggy** is a production-ready, white-label Swiggy clone: a complete food-delivery platform with customer, restaurant, and delivery-partner apps — delivered with **100% source code ownership** in **6 working days**.
 
 > 🍔 **See it running before you talk to anyone.** Live customer app, restaurant panel, rider app, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/swiggy-clone#demo). No sales call required.
 
@@ -73,7 +73,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$3,699**, transparent on the [solution page](https://miracuves.com/swiggy-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$3,699**, transparent on the [solution page](https://miracuves.com/swiggy-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -82,10 +82,12 @@ Custom food-delivery platforms run $80k–$400k and 6–12 months. A proven whit
 ## 📚 Resources
 
 - 📖 [Swiggy Clone — Full Solution Page](https://miracuves.com/swiggy-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Food Delivery App Cost in 2026?](https://miracuves.com/swiggy-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Swiggy Clone Script in 2026](https://miracuves.com/swiggy-clone/blog/) features, pricing & launch guide
-- 🧠 [Why Cloud Kitchens Need a Different POS](https://miracuves.com/swiggy-clone/blog/) KDS, virtual brands, packaging rules
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/swiggy-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Food Delivery App Cost in 2026?](https://miracuves.com/swiggy-clone#features) pricing breakdown & what's included
+- 📝 [Best Swiggy Clone Script in 2026](https://miracuves.com/swiggy-clone#features) features, pricing & launch guide
+- 🧠 [Why Cloud Kitchens Need a Different POS](https://miracuves.com/swiggy-clone#features) KDS, virtual brands, packaging rules
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/swiggy-clone#faq) every claim we make, verified
+- 💻 [Swiggy Clone — Technical Stack](https://miracuves.com/swiggy-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Swiggy Clone — How It Works / User Flow](https://miracuves.com/swiggy-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -97,7 +99,7 @@ Custom food-delivery platforms run $80k–$400k and 6–12 months. A proven whit
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/swiggy-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/swiggy-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: swiggy clone, swiggy clone script, food delivery app development, restaurant ordering, white label food delivery, cloud kitchen, Flutter food app, Node.js food platform*
 
@@ -108,7 +110,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Swiggy Clone
-{MX_NAME}         MXIggy
+{MX_NAME}         mxiggy
 {CATEGORY}        Food Delivery & Restaurant Ordering Platform
 {DEMO_WEB}        mxiggy.mimeld.com
 {PRICE}           $3,699
